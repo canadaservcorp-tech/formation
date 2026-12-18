@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://canadaservcorp-tech.github.io/formation/sitemap.xml
